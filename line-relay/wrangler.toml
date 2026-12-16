@@ -1,0 +1,10 @@
+name = "line-relay"
+main = "worker.js"
+compatibility_date = "2026-12-15"
+
+[[kv_namespaces]]
+binding = "PUSH_COUNTER"
+id = "PLACEHOLDER"
+
+[vars]
+PUSH_MONTHLY_LIMIT = "200"
