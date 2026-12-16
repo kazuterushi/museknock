@@ -4,7 +4,7 @@ compatibility_date = "2026-12-15"
 
 [[kv_namespaces]]
 binding = "PUSH_COUNTER"
-id = "PLACEHOLDER"
+id = "515b086d2e1d4e1b83332af2833cf8bf"
 
 [vars]
 PUSH_MONTHLY_LIMIT = "200"
