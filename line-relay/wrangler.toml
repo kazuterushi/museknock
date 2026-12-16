@@ -9,8 +9,8 @@ id = "515b086d2e1d4e1b83332af2833cf8bf"
 [vars]
 PUSH_MONTHLY_LIMIT = "200"
 
-# 誤って museknock 本体の設定でデプロイされた際に line-relay に追加された
-# Durable Object クラス Inbox を削除する。削除が反映されたらこの節は消してよい。
-[exports.Inbox]
-type = "durable-object"
-state = "deleted"
+[observability.logs]
+enabled = true
+head_sampling_rate = 1
+invocation_logs = true
+persist = true
